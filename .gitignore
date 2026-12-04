@@ -13,6 +13,15 @@ Thumbs.db
 *.swp
 *.swo
 
-# Local configuration
+# Local configuration & secrets
 .env
+.env.*
+!.env.example
+!.env.tpl
+*.key
+*.pem
+*.crt
+.hostinger-credentials
+*secret*
+*credentials*
 *.log
