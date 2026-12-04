@@ -10,5 +10,8 @@ Community Applications XML template repository for Tom's Unraid server (`ThomasK
   2. Validate XML syntax before committing (`xmllint --noout templates/*.xml`).
   3. Update `README.md` with the template name, port, and appdata path.
 
+## Git Workflow
+- Never push directly to `main`. Always make changes on a branch and open a Pull Request on GitHub for review before merging.
+
 ## Security
 - Never include real passwords, API tokens, private keys, or internal-only LAN secrets in XML templates or examples; use placeholder values only.
